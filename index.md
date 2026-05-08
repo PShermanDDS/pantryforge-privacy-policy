@@ -111,4 +111,4 @@ The “Last updated” date will always reflect the latest version.
 If you have questions about this Privacy Policy, contact:
 
 Horizon Arc Digital  
-Email: horizonarcapps@gmail.com
+Email: horizonarcdigital@gmail.com
